@@ -182,7 +182,7 @@ Ir para: [**ADM**](#ADM) | [**AZUL**](#AZUL) |[**BASE CT**](#BASE-CT) | [**BASE 
 
 1. Smoke: TELHADO TR → PORTA INTERNA DO TERRA |  [YouTube](https://youtu.be/JzRO4yDs8m0) | Ref. 161.7233;
 2. Smoke: TELHADO TR → CAT/CEU |  [YouTube](https://youtu.be/HwnBc6JAHWw) | Ref. 161.9235;
-3. Smoke: TELHADO TR → CAT/CEU |  [YouTube](https://youtu.be/k6Ui4MjlGMU) | Ref. 161.6743;
+3. Smoke: TELHADO TR → CAT/CEU |  [YouTube](https://youtu.be/K7bNfkWF4Tk) | Ref. 161.6743R1;
 4. Molotov: TELHADO TR → TETO DA CASINHA |  [YouTube](https://youtu.be/sdsrpo6xcYM) | Ref. 162.8001;
 5. Molotov: TELHADO TR → TETO DA CASINHA |  [YouTube](https://youtu.be/ip7jJw3aChY) | Ref. 162.8002;
 6. Molotov: TELHADO TR → REATOR DA A |  [YouTube](https://youtu.be/TY5ubZlLXRc) | Ref. 162.9364;
