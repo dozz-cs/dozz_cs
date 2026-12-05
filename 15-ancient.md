@@ -35,8 +35,9 @@ Ir para: [**BASE CT**](#BASE-CT) | [**BASE TR**](#BASE-TR) | [**BANANA**](#BANAN
 10. Smoke: BASE TR → ENTRADA DO CHITA (ESCURO) |  [YouTube](https://youtu.be/8iLGYXp5qu0) | Ref. 151.7320;
 11. Smoke: BASE TR → ENTRADA DO CHITA (ESCURO) |  [YouTube](https://youtu.be/hozAM96BhFY) | Ref. 151.6905;
 12. Smoke: BASE TR → SOL | [YouTube](https://youtu.be/kXy8dDUM1O0) | Ref. 151.5349-R0;
-13. Flash: BASE TR → MEIO, COM SAÍDA, SEM SAÍDA, VARANDA, JANELÃO |  [YouTube](https://youtu.be/1U5KYiJI-d0) | Ref. 153.4390;
-14. Flash: BASE TR → MEIO, COM SAÍDA, VARANDA, JANELÃO |  [YouTube](https://youtu.be/am2lODBcTZg) | Ref. 153.0551;
+13. Smoke: BASE TR → PILAR |  [YouTube](https://youtu.be/sfvXzFc09Nc) | Ref. 151.4923R0;
+14. Flash: BASE TR → MEIO, COM SAÍDA, SEM SAÍDA, VARANDA, JANELÃO |  [YouTube](https://youtu.be/1U5KYiJI-d0) | Ref. 153.4390;
+15. Flash: BASE TR → MEIO, COM SAÍDA, VARANDA, JANELÃO |  [YouTube](https://youtu.be/am2lODBcTZg) | Ref. 153.0551;
 
 
 #### [**BANANA**](#TOP)
@@ -74,13 +75,14 @@ Ir para: [**BASE CT**](#BASE-CT) | [**BASE TR**](#BASE-TR) | [**BANANA**](#BANAN
 #### [**CORREDOR**](#TOP)
 
 
-1. Smoke: CORREDOR → RAMPA |  [YouTube](https://youtu.be/7wCkYwz3snY) | Ref. 151.7100;
-2. Smoke: CORREDOR → SAÍDA DO ESCURO |  [YouTube](https://youtu.be/oIXtHvGQuYw) | Ref. 151.7713;
-3. Smoke: CORREDOR → SAÍDA DO ESCURO |  [YouTube](https://youtu.be/jwIi5YTEryw) | Ref. 151.4820;
+1. Smoke: CORREDOR → BANANA |  [YouTube](https://youtu.be/QQ_BX7vvjsc) | Ref. 151.2883R0;
+2. Smoke: CORREDOR → BOCA DO FUNDO |  [YouTube](https://youtu.be/rz6DJKI5zrc) | Ref. 151.8701;
+3. Smoke: CORREDOR → ENTRADA DA LIGAÇÃO |  [YouTube](https://youtu.be/VPdB2iyXho8) | Ref. 151.9843;
 4. Smoke: CORREDOR → PORTA |  [YouTube](https://youtu.be/EGVchbYrR-o) | Ref. 151.9320;
-5. Smoke: CORREDOR → ENTRADA DA LIGAÇÃO |  [YouTube](https://youtu.be/VPdB2iyXho8) | Ref. 151.9843;
-6. Smoke: CORREDOR → BOCA DO FUNDO |  [YouTube](https://youtu.be/rz6DJKI5zrc) | Ref. 151.8701;
-7. Molotov: CORREDOR → RAMPA |  [YouTube](https://youtu.be/tR05yAW7O4E) | Ref. 152.7872;
+5. Smoke: CORREDOR → RAMPA |  [YouTube](https://youtu.be/7wCkYwz3snY) | Ref. 151.7100;
+6. Smoke: CORREDOR → SAÍDA DO ESCURO |  [YouTube](https://youtu.be/oIXtHvGQuYw) | Ref. 151.7713;
+7. Smoke: CORREDOR → SAÍDA DO ESCURO |  [YouTube](https://youtu.be/jwIi5YTEryw) | Ref. 151.4820;
+8. Molotov: CORREDOR → RAMPA |  [YouTube](https://youtu.be/tR05yAW7O4E) | Ref. 152.7872;
 
 
 #### [**CT DA B**](#TOP)
